@@ -4,43 +4,43 @@
 
 <!-- STATS_START -->
 ### 📊 Результаты скоростного тестирования:
-- **Последний замер скорости:** `2026-12-28 02:18:45 UTC`
-- **Максимальная скорость в топе:** **`⚡ 9.9 Mbps`**
-- **Рабочих серверов всего:** **`50`** из `138` проверенных
-- **📱 Готовы для мобильных операторов (МТС):** **`29`** (вынесены на первые места)
-- **Средний пинг:** `490 ms`
-- **Время полного тестирования:** `28.9 сек`
+- **Последний замер скорости:** `2026-12-28 10:12:31 UTC`
+- **Максимальная скорость в топе:** **`⚡ 5.6 Mbps`**
+- **Рабочих серверов всего:** **`50`** из `114` проверенных
+- **📱 Готовы для мобильных операторов (МТС):** **`36`** (вынесены на первые места)
+- **Средний пинг:** `796 ms`
+- **Время полного тестирования:** `13.3 сек`
 - **Автообновление:** каждые 30 минут
 
 ## ⚡ Топ самых быстрых серверов (вверху — проверенные для МТС/Мобильных сетей):
 
 | # | Скорость | Сеть | Адрес:Порт | Имя сервера | Пинг |
 |---|----------|------|------------|-------------|------|
-| #01 | **⚡ 8.1 Mbps** | 📱 МТС / Мобайл | `de1.atlas.antiviruses.cc:443` | 🇩🇪 Germany [*CIDR] | 506 ms |
-| #02 | **⚡ 8.0 Mbps** | 📱 МТС / Мобайл | `5.42.96.244:443` | 🇩🇪 Germany [*CIDR] | 505 ms |
-| #03 | **⚡ 8.0 Mbps** | 📱 МТС / Мобайл | `de1.atlas.antiviruses.cc:443` | 🇩🇪 Germany [*CIDR] | 522 ms |
-| #04 | **⚡ 7.9 Mbps** | 📱 МТС / Мобайл | `de1.atlas.antiviruses.cc:443` | 🇩🇪 Germany [*CIDR] | 517 ms |
-| #05 | **⚡ 7.9 Mbps** | 📱 МТС / Мобайл | `de1.atlas.antiviruses.cc:443` | 🇩🇪 Germany [*CIDR] | 519 ms |
-| #06 | **⚡ 7.0 Mbps** | 📱 МТС / Мобайл | `claude.prem-ai.shop:443` | 🌐 Anycast-IP | 🇫🇮 🇺🇸 [*CID | 721 ms |
-| #07 | **⚡ 6.5 Mbps** | 📱 МТС / Мобайл | `160.5.211.234:443` | 🌐 Anycast-IP | 🇬🇧 [*CIDR] | 521 ms |
-| #08 | **⚡ 5.9 Mbps** | 📱 МТС / Мобайл | `5.129.243.169:443` | 🇺🇸 United States [*CIDR] | 883 ms |
-| #09 | **⚡ 5.8 Mbps** | 📱 МТС / Мобайл | `5.129.243.169:443` | 🇺🇸 United States [*CIDR] | 891 ms |
-| #10 | **⚡ 5.7 Mbps** | 📱 МТС / Мобайл | `5.129.243.169:443` | 🇺🇸 United States [*CIDR] | 883 ms |
-| #11 | **⚡ 4.4 Mbps** | 📱 МТС / Мобайл | `194.58.102.160:443` | 🇳🇱 The Netherlands | 🌐 [*C | 622 ms |
-| #12 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `176.108.246.254:443` | 🇵🇱 Poland [*CIDR] | 424 ms |
-| #13 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `213.171.26.167:443` | 🇵🇱 Poland [*CIDR] | 428 ms |
-| #14 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `176.108.251.116:443` | 🇵🇱 Poland [*CIDR] | 430 ms |
-| #15 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `201.34.135.226:443` | 🇫🇮 Finland [*CIDR] | 450 ms |
-| #16 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `176.108.250.230:443` | 🌐 Anycast-IP | 🇫🇷 🇯🇲 [*CID | 516 ms |
-| #17 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `89.23.96.20:443` | 🇺🇸 United States [*CIDR] | 520 ms |
-| #18 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `129.101.102.246:443` | 🇺🇸 United States [*CIDR] | 524 ms |
-| #19 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `109.73.205.245:443` | 🇺🇸 United States [*CIDR] | 538 ms |
-| #20 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `5.129.223.168:443` | 🇺🇸 United States [*CIDR] | 542 ms |
-| #21 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `129.101.103.243:443` | 🇺🇸 United States [*CIDR] | 545 ms |
-| #22 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `129.101.105.235:443` | 🇺🇸 United States [*CIDR] | 547 ms |
-| #23 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `files-95.antiviruses.cc:443` | 🇺🇸 United States [*CIDR] | 557 ms |
-| #24 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `files-95.antiviruses.cc:443` | 🇺🇸 United States [*CIDR] | 560 ms |
-| #25 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `files-95.antiviruses.cc:443` | 🇺🇸 United States [*CIDR] | 563 ms |
+| #01 | **⚡ 5.6 Mbps** | 📱 МТС / Мобайл | `193.233.247.193:443` | 🇺🇸 United States [*CIDR] | 859 ms |
+| #02 | **⚡ 5.4 Mbps** | 📱 МТС / Мобайл | `193.233.247.193:443` | 🇺🇸 United States [*CIDR] | 878 ms |
+| #03 | **⚡ 5.2 Mbps** | 📱 МТС / Мобайл | `193.233.247.193:443` | 🇺🇸 United States [*CIDR] | 878 ms |
+| #04 | **⚡ 5.2 Mbps** | 📱 МТС / Мобайл | `193.233.247.193:443` | 🇺🇸 United States [*CIDR] | 882 ms |
+| #05 | **⚡ 4.1 Mbps** | 📱 МТС / Мобайл | `dl-39.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 769 ms |
+| #06 | **⚡ 4.1 Mbps** | 📱 МТС / Мобайл | `dl-39.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 777 ms |
+| #07 | **⚡ 2.1 Mbps** | 📱 МТС / Мобайл | `mirror-53.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1054 ms |
+| #08 | **⚡ 2.0 Mbps** | 📱 МТС / Мобайл | `mirror-53.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1054 ms |
+| #09 | **⚡ 1.9 Mbps** | 📱 МТС / Мобайл | `cache-46.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1277 ms |
+| #10 | **⚡ 1.9 Mbps** | 📱 МТС / Мобайл | `cache-46.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1300 ms |
+| #11 | **⚡ 1.6 Mbps** | 📱 МТС / Мобайл | `update-70.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1003 ms |
+| #12 | **⚡ 1.5 Mbps** | 📱 МТС / Мобайл | `defs-41.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1364 ms |
+| #13 | **⚡ 1.4 Mbps** | 📱 МТС / Мобайл | `repo-23.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1008 ms |
+| #14 | **⚡ 1.0 Mbps** | 📱 МТС / Мобайл | `repo-23.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1003 ms |
+| #15 | **⚡ 0.9 Mbps** | 📱 МТС / Мобайл | `repo-25.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 768 ms |
+| #16 | **⚡ 0.8 Mbps** | 📱 МТС / Мобайл | `media-94.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 767 ms |
+| #17 | **⚡ 0.8 Mbps** | 📱 МТС / Мобайл | `media-94.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1075 ms |
+| #18 | **⚡ 0.8 Mbps** | 📱 МТС / Мобайл | `defs-41.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 1122 ms |
+| #19 | **⚡ 0.6 Mbps** | 📱 МТС / Мобайл | `knoll.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 768 ms |
+| #20 | **⚡ 0.6 Mbps** | 📱 МТС / Мобайл | `repo-25.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 776 ms |
+| #21 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `194.26.229.23:443` | 🇵🇱 Poland | 🌐 | [*CIDR] | 651 ms |
+| #22 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `pkg-15.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 762 ms |
+| #23 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `static-29.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 775 ms |
+| #24 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `cache-24.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 786 ms |
+| #25 | **⚡ 0.5 Mbps** | 📱 МТС / Мобайл | `cache-24.antiviruses.cc:443` | 🇺🇸 United States | [*CIDR] | 800 ms |
 <!-- STATS_END -->
 
 ## 🔗 Ссылки на подписку для ваших приложений
